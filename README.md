@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey all, I'm DetroitBeagle
 
-<!--
-**DetroitBeagle/DetroitBeagle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer who loves basketball
 
-Here are some ideas to get you started:
+> Hey! I'm an embedded systems developer. Writes Zig. Loves birdwatching. Native Serbian, fluent Slovak.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- debugging
+- developer tooling
+- `Swift & iOS`
+- `C++ & Python`
+- `Python, Go & Rust`
+- `PHP`
+- `Python & Django`
+- `Perl`
+- `TypeScript & Node.js`
+- 🔭 Currently building a home lab setup
+- 🎯 Interested in debugging and developer tooling
+- 🌱 Learning Lithuanian and Japanese
+- 💬 Ask me about debugging
